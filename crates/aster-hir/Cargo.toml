@@ -1,0 +1,17 @@
+[package]
+name = "aster-hir"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+aster-ast = { path = "../aster-ast" }
+aster-sema = { path = "../aster-sema" }
+aster-span = { path = "../aster-span" }
+
+[dev-dependencies]
+aster-parser = { path = "../aster-parser" }
+
+[lib]
+path = "src/lib.rs"

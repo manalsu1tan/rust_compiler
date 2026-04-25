@@ -1,0 +1,24 @@
+[workspace]
+members = [
+    "crates/aster-ast",
+    "crates/aster-driver",
+    "crates/aster-diag",
+    "crates/aster-hir",
+    "crates/aster-lexer",
+    "crates/aster-mir",
+    "crates/aster-parser",
+    "crates/aster-sema",
+    "crates/aster-span",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "MIT"
+authors = ["Manal"]
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unwrap_used = "deny"

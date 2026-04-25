@@ -1,0 +1,14 @@
+[package]
+name = "aster-lexer"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+aster-diag = { path = "../aster-diag" }
+aster-span = { path = "../aster-span" }
+
+[lib]
+path = "src/lib.rs"
+
